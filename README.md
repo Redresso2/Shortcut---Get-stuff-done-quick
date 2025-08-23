@@ -3,9 +3,8 @@ README
 Installation
 To install this extension, follow these steps:
 
-1. **Download the extension**: Download the extension folder from this repository. 
+1. **Download the extension**: Download Release v1.0.0 from this repository. 
 2. **Extract the ZIP file**: Select the zip file and extract it using WinRAR, 7zip or any other software
-3. **FOlder management**: After extracting the zip file, remove a second follder from the extracted one
 3. **Open Extension Manager**: Go to the Extension Manager(chrome://extensions/) in your browser, where you can see all your installed extensions.
 4. **Enable Developer Mode**: Click on the "Developer mode" toggle switch in the top right corner.
 5. **Load Unpacked Extension**: Click on "Load unpacked" and select the extension folder.
